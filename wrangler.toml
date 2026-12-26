@@ -1,6 +1,6 @@
 
-name = "manox-script-worker"
-main = "src/index.js"
+name = "xd"
+main = "server.js"
 compatibility_date = "2026-12-26"
 workers_dev = true
 
